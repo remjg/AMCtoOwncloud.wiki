@@ -8,5 +8,6 @@ Refactoring:
 
 New features: 
 * add an optional "share by link" capability that write the .csv file accordingly
-* make optional the "share with user" feature
 * shorten links
+* make optional the "share with user" feature
+* add *Dolphin* (KDE file manager) integration via a custom *Service Menu*
