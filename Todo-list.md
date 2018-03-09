@@ -1,6 +1,3 @@
-Bug:
-* If `replace_csv=True`, semicolons `:` are added one more time each time the script is executed
-
 Various improvements:
 * pathlib instead of os.path
 
@@ -9,5 +6,6 @@ Refactoring:
 
 New features: 
 * shorten links
-* write a LaTeX file that extract students name and links and write a letter for each student
+* write a LaTeX file that extracts students names and links and writes a letter for each student
 * add *Dolphin* (KDE file manager) integration via a custom *Service Menu*
+* add *Thunar (*XFCE* file manager) integration via a *Custom Action*
