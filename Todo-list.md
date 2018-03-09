@@ -1,3 +1,6 @@
+Bug:
+* If `replace_csv=True`, semi-colons `:` are added at the end of lines each time the script is executed
+
 Various improvements:
 * pathlib instead of os.path
 
